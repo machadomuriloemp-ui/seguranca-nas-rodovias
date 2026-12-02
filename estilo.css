@@ -1,0 +1,336 @@
+/*seletor{propriedade:valor;}*/
+
+@import url('https://fonts.googleapis.com/css2?family=Harmattan:wght@400;500;600;700&family=Hubballi&display=swap');
+
+*{margin: 0;padding: 0;}
+
+body{
+	background-color: #FFFBEA;
+}
+
+#estrutura{
+	display: grid;
+	grid-template-columns: 1fr 4fr;
+	grid-template-areas:
+		"cabecalho cabecalho"
+		"menu menu"
+		"lateral principal"
+		"rodape rodape";
+}
+
+header{
+	grid-area: cabecalho;
+}
+
+header img{
+	width: 100%; height: 380px;
+}
+
+nav{
+	grid-area: menu;
+	background-color: #008C3C;
+	text-align: center;
+	padding: 10px;
+}
+
+aside{
+	grid-area: lateral;
+}
+
+main{
+	grid-area: principal;
+}
+
+a{
+	font: 1.2rem 'Harmattan', sans-serif;
+	text-decoration: none;
+}
+
+.a-menu{
+	margin-right: 40px;
+	font-weight: bold;
+}
+
+.a-menu:link, .a-menu:visited{
+	color: #FFFFFF;
+}
+
+.a-menu:hover, .a-menu:active{
+	color: #FCCC14;
+}
+
+article{
+	width: 100%;
+	background-color: #FFFFFF;
+	padding: 20px;
+	box-sizing: border-box;
+	}
+
+h1{
+	 font: 3rem "Hubballi", sans-serif;
+	 font-weight: 500;
+	 font-style: normal;
+	 color: #005CDC;
+	 text-align: center;
+	 margin-bottom: 30px;
+}
+
+
+p{
+	font: 1.5rem 'Harmattan', sans-serif;
+	font-weight: 400;
+	font-style: normal;
+	color: #757575;
+	text-align: justify;
+	line-height: 25px;
+}
+
+#destaque{
+	color: #000000;
+}
+
+section{
+	padding: 20px;
+}
+
+#lista_de_rodovias{
+	background-color: #2EAD5F;
+	padding: 30px 20px;
+	box-sizing: border-box;
+}
+
+#lista_de_rodovias h2{
+	color: #FFFFFF;
+}
+
+h2{
+	 font: 2rem "Hubballi", sans-serif;
+	 font-weight: 500;
+	 font-style: normal;
+	 color: #005CDC;
+	 text-align: center;
+	 margin-bottom: 20px;
+}
+
+ul{
+	font: 1.5rem 'Harmattan', sans-serif;
+	font-weight: 400;
+	font-style: normal;
+	color: #FFFFFF;
+	text-align: justify;
+	list-style-type: square;
+	padding: 20px 40px;
+}
+
+li{
+	margin-bottom: 10px;
+
+}
+
+#conheca_os_riscos{
+	background-color: #FDE47A;
+}
+
+#analises{
+	background-color: #4A8FE7;
+}
+
+#analises h2{
+	color: #FFFFFF;
+}
+
+.container{
+	display: flex;
+	justify-content: center;
+	margin-top: 20px;
+	margin-bottom: 20px;
+}
+
+.card{
+	background-color: #FFFFFF;
+	width: 30%;
+	margin: 10px;
+	border-radius: 8px;
+	box-shadow: 0 4px 8px #555555;
+	transition: 0.5s;
+}
+
+.card:hover{
+	box-shadow: 0 8px 16px #555555;
+}
+
+.card img{
+	width: 100%;
+	border-radius: 8px 8px 0 0;
+}
+
+.card-content{
+	padding: 10px;
+}
+
+.card h3{
+	 font: 1.8rem "Hubballi", sans-serif;
+	 font-weight: 500;
+	 color: #008C3C;
+	 text-align: center;
+	 margin-bottom: 10px;
+}
+
+.card-content p{
+	font-size: 1.1rem;
+	line-height: 20px;
+}
+
+#campanhas_em_destaque{
+	background-color: #FFFFFF;
+}
+
+#container_destaque{
+	display: flex;
+}
+
+.coluna_destaque{
+	padding: 40px;
+}
+
+#campanhas_em_destaque p{
+	margin-bottom: 10px;
+}
+
+video{
+	width: 400px;
+}
+
+.container_img{
+	margin-top: 40px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.img_icone{
+	width: 30px;
+	height: 30px;
+	padding: 10px;
+}
+
+.container_img p{
+	margin-bottom: 0;
+}
+
+.container_img a{
+	color: #005CDC;
+	font-weight: bold;
+}
+
+footer{
+	grid-area: rodape;
+	background-color: #008C3C;
+	padding: 20px;
+}
+
+footer p{
+	color: #FFFFFF;
+	text-align: center;
+}
+
+footer a{
+	color: #FFFFFF;
+	font-size: 1.5rem;
+}
+
+#bt_topo{
+	width: 50px;
+	height: 50px;
+	background-color: #005CDC;
+	color: #FFFFFF;
+	border-radius: 25px;
+	text-align: center;
+	line-height: 50px;
+	font-weight: bold;
+	position: fixed;
+	bottom: 30px;
+	right: 30px;
+}
+
+#bt_topo:hover{
+	background-color: #FCCC14;
+	color: #005CDC;
+}
+
+footer a:hover{
+	color: #FCCC14;
+}
+
+#pagina_relato{
+	background-color: #FFFFFF;
+}
+
+#pagina_relato p{
+	margin-bottom: 20px;
+}
+
+form{
+	width: 500px;
+	margin: 0 auto;
+}
+
+input, select, textarea{
+	width: 100%;
+	height: 30px;
+	margin-bottom: 10px;
+	padding-left: 5px;
+	box-sizing: border-box;
+	border: 1px solid #C4C4C4;
+	font: 1.1rem 'Harmattan', sans-serif;
+	color: #757575;
+}
+
+label, legend{
+	font: 1.2rem 'Harmattan', sans-serif;
+	color: #212121;
+}
+
+textarea{
+	height: 80px;
+}
+
+fieldset{
+	border: 1px solid #FCCC14;
+	margin-bottom: 10px;
+	padding: 10px;
+}
+
+#data_hora{
+	display: flex;
+}
+
+#data_hora div{
+	margin-right: 10px;
+}
+
+input[type=radio], input[type=checkbox]{
+	width: 15px;
+	height: 15px;
+	margin-left: 50px;
+	margin-bottom: 0;
+}
+
+#botoes_form{
+	display: flex;
+}
+
+input[type=submit], input[type=reset]{
+	margin: 10px;
+	color: #FFFFFF;
+	border: none;
+	border-radius: 5px;
+}
+
+input[type=submit]{
+	background-color: #008C3C;
+}
+
+input[type=reset]{
+	background-color: #005CDC;
+}

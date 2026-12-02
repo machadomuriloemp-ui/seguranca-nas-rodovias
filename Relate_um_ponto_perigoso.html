@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+	<head>
+
+		<title>SEGURANÇA NAS RODOVIAS</title>
+		<meta charset="utf-8" />
+		<meta name="author" content="Ana Beatriz Lima Parente e Jefferson Murilo Machado" />
+		<meta name="keywords" content="SEGURANÇA, RODOVIAS, acidentes, PRF, Goiás" />
+		<meta name="description" content="Informações sobre a segurança nas rodovias federais que cortam o estado de Goiás" />
+		<link rel="stylesheet" type="text/css" href="estilo.css"/>
+		<script src="script.js" defer></script>
+
+	</head>
+
+	<body>
+
+		<div id="estrutura">
+
+			<header>
+
+				<img src="Imagens/banner.png" alt="banner contendo o título da página: Segurança nas Rodovias; imagem de rodovia com sinalização e viatura da Polícia Rodoviária Federal"/>
+
+			</header>
+
+			<nav>
+
+				<a class="a-menu" href="index.html">Home</a>
+				<a class="a-menu" href="index.html#lista_de_rodovias">Rodovias</a>
+				<a class="a-menu" href="index.html#conheca_os_riscos">Conheça os riscos</a>
+				<a class="a-menu" href="index.html#analises">Análises</a>
+				<a class="a-menu" href="index.html#campanhas_em_destaque">Campanhas em Destaque</a>
+				<a class="a-menu" href="#">Relate um Ponto Perigoso</a>
+
+			</nav>
+
+			<aside id="lista_de_rodovias">
+
+				<h2>Rodovias Federais em Goiás</h2>
+
+				<ul>
+					<li>BR-020</li>
+					<li>BR-040</li>
+					<li>BR-050</li>
+					<li>BR-060</li>
+					<li>BR-070</li>
+					<li>BR-080</li>
+					<li>BR-153</li>
+					<li>BR-158</li>
+					<li>BR-251</li>
+					<li>BR-364</li>
+					<li>BR-414</li>
+					<li>BR-452</li>
+					<li>BR-457</li>
+					<li>BR-490</li>
+				</ul>
+
+			</aside>
+
+			<main>
+
+				<section id="pagina_relato">
+
+					<h1>Relate um Ponto Perigoso</h1>
+
+					<p>Este formulário tem como objetivo reunir informações dos usuários sobre trechos perigosos nas rodovias federais de Goiás. Podem ser informados problemas como buracos, falta de sinalização, curvas perigosas e pontos com acidentes frequentes.</p>
+
+					<p>O relato será feito com base na experiência de cada participante, considerando a rodovia utilizada e o local do problema. As informações contribuirão para identificar os trechos que mais precisam de atenção e melhorias.</p>
+
+					<form id="formulario">
+						<label for="nome">Nome:</label>
+						<input id="nome" type="text" name="nome_completo" placeholder="Digite seu nome completo" required>
+
+						<label for="email">E-mail:</label>
+						<input id="email" type="email" name="email" placeholder="texto@texto.com" required>
+
+						<label for="rodovia">Rodovia:</label>
+						<input id="rodovia" type="text" name="rodovia" placeholder="Ex.: BR-153" required>
+
+						<label for="km">Quilômetro (km):</label>
+						<input id="km" type="number" name="km" placeholder="Digite o km aproximado" required>
+
+						<div id="data_hora">
+							<div>
+								<label for="data">Data:</label>
+								<input id="data" type="date" name="data" required>
+							</div>
+							<div>
+								<label for="hora">Hora:</label>
+								<input id="hora" type="time" name="hora" required>
+							</div>
+						</div>
+
+						<p>Classifique o ponto:</p>
+
+						<label for="nivel_risco">Nível de risco</label>
+						<select id="nivel_risco" name="nivel_risco">
+							<option value="">Selecione</option>
+							<option value="alto">Alto</option>
+							<option value="medio">Médio</option>
+							<option value="baixo">Baixo</option>
+						</select>
+
+						<label for="tipo_trecho">Tipo de trecho</label>
+						<select id="tipo_trecho" name="tipo_trecho">
+							<option value="">Selecione</option>
+							<option value="reta">Reta</option>
+							<option value="curva">Curva</option>
+							<option value="ponte">Ponte</option>
+							<option value="cruzamento">Cruzamento</option>
+						</select>
+
+						<label for="iluminacao_trecho">Iluminação do trecho</label>
+						<select id="iluminacao_trecho" name="iluminacao_trecho">
+							<option value="">Selecione</option>
+							<option value="boa">Boa</option>
+							<option value="regular">Regular</option>
+							<option value="ruim">Ruim</option>
+							<option value="inexistente">Inexistente</option>
+						</select>
+
+						<fieldset>
+							<legend>Presenciou algum acidente no local?</legend>
+							<input id="sim" type="radio" name="acidente" value="sim"/><label for="sim">Sim</label><br/>
+							<input id="nao" type="radio" name="acidente" value="nao"/><label for="nao">Não</label>
+						</fieldset>
+
+						<fieldset>
+							<legend>Quais problemas existem no local?</legend>
+							<input id="buraco" type="checkbox" name="problema" value="buracos"><label for="buraco">Buracos</label><br/>
+							<input id="sinalizacao" type="checkbox" name="problema" value="sinalizacao"><label for="sinalizacao">Falta de Sinalização</label><br/>
+							<input id="curva" type="checkbox" name="problema" value="curva"><label for="curva">Curva Perigosa</label><br/>
+							<input id="acostamento" type="checkbox" name="problema" value="acostamento"><label for="acostamento">Sem Acostamento</label><br/>
+							<input id="animais" type="checkbox" name="problema" value="animais"><label for="animais">Animais na Pista</label><br/>
+							<input id="outro" type="checkbox" name="problema" value="outro"><label for="outro">Outro</label><br/>
+						</fieldset>
+
+						<label for="mensagem">Descreva o ponto perigoso:</label>
+						<textarea id="mensagem" name="mensagem"></textarea>
+
+						<div id="botoes_form">
+							<input type="submit" name="btn_enviar" value="ENVIAR">
+							<input type="reset" name="btn_cancelar" value="CANCELAR">
+						</div>
+
+						<p id="mensagem_confirmacao"></p>
+					</form>
+
+				</section>
+
+			</main>
+
+			<footer>
+
+				<p>Desenvolvido por Ana Beatriz Lima Parente e <a href="https://www.linkedin.com/in/jefferson-murilo-machado-6990b0bb/" target="_blank">Jefferson Murilo Machado</a> - 2026</p>
+
+			</footer>
+
+		</div>
+
+		<a id="bt_topo" href="#">&uarr;</a>
+
+	</body>
+</html>
